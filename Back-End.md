@@ -3,6 +3,8 @@ This page will house information about the back-end of Project Maestro.
 # Database Design
 This section outlines the database design of Project Maestro.
 
+
+
 ## Tables & Schemas
 This section outlines each table in the database of Project Maestro and its schema.
 
