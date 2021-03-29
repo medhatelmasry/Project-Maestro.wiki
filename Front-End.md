@@ -1,9 +1,26 @@
-This page will house the information about the front-end of Project Maestro.
-# Courses
-This section will explain what the courses page will hold, and what one can do on that page.
+# Front-end
+These are pages that a student will see, they are made using react.
+## Landing page
 
-# Projects
-This section will explain what the projects page will hold, and what one can do on that page.
+## Login page
 
-# Teams
-This section will explain what the teams page will hold, and what one can do on that page.
+## Courses page
+
+## Project outlines page
+
+## Project outline page
+
+## Project goals page
+
+
+# Back-end
+These are pages that an instructor will see, they are made using php.
+## Assignment page
+
+## Courses page
+
+## Project outlines page
+
+## Teams page
+
+## Team page
