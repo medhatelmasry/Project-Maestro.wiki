@@ -1,6 +1,6 @@
 # Table of Contents
 
-### [Welcome To Project Maestro](Welcome-To-Project-Maestro)
+### [Welcome To Project Maestro](Home)
 
 ## Database Details
 
