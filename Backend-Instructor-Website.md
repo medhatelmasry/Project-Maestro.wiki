@@ -90,8 +90,7 @@ This section outlines the _Add Students_ page.
 
 ## View Project Outlines Page
 This section outlines the _View Projects_ page.
-
-!(View Project Outlines Page)[]
+![](https://media.discordapp.net/attachments/809560642959704125/830919070324359258/Screenshot_52.png)
 
 ### Functionality
 
