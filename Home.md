@@ -24,10 +24,42 @@ The [_Database_](https://github.com/medhatelmasry/Project-Maestro/wiki/Database)
     * [Sample Data](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#sample-data)
 
 ### Frontend Student Website
-The _Frontend Student Website_ page contains descriptions about every page a student user can see. This includes details about the design and functionality of every page.
+The [_Frontend Student Website_](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website) page contains descriptions about every page a student user can see. This includes details about the design and functionality of every page.
 
 #### Quick Section Links:
-* 
+* [Student Website](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#student-website)
+    * [Landing Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#landing-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality)
+            * [Login Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#login-button)
+            * [Sign Up Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#sign-up-button)
+    * [Login Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#login-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-1)
+            * [Login Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#login-button-1)
+    * [Sign Up Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#sign-up-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-2)
+            * [Sign Up Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#sign-up-button-1)
+    * [Dashboard/Courses Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#dashboardcourses-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-3)
+            * [View Course Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#view-course-button)
+    * [Project Outlines Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#project-outlines-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-4)
+            * [View Project Outline Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#view-project-outline-button)
+    * [View Project Outline Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#view-project-outline-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-5)
+            * [View Your Project Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#view-your-project-button)
+    * [Your Project Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#your-project-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-6)
+            * [Create A Project Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#create-a-project-button)
+            * [Join A Team](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#join-a-team-button)
+    * [Join Team Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#join-team-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-7)
+            * [Join Team Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#join-team-button)
+    * [Project Goals Page](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#project-goals-page)
+        * [Functionality](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#functionality-8)
+            * [Complete Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#complete-button)
+            * [Edit Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#edit-button)
+            * [Delete Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#delete-button)
+            * [Goal Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#add-goal-button)
 
 ### Backend Instructor Website
 The _Backend Instructor Website_ page contains descriptions about every page an instructor user can see. This includes details about the design and functionality of every page.
