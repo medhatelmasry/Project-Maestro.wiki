@@ -81,8 +81,7 @@ The view courses page shows a list of all the courses added by the instructors. 
 
 ## Add Students Page
 This section outlines the _Add Students_ page.
-
-!(Add Students Page)[]
+![](https://media.discordapp.net/attachments/809560642959704125/830919070324359258/Screenshot_52.png)
 
 ### Functionality
 
