@@ -6,6 +6,16 @@ The following sections outline all the pages for the backend instructor website.
 ## Landing Page
 The landing page contains two buttons i.e. login and sign up that redirect to the login and register page respectively.
 
+[Insert Screenshots here]
+
+### Functionality
+
+#### Login Button
+The user can click on the Login button to go to the login page.
+
+#### Register Button
+The user can click on the Register button to go to the register page.
+
 ## Registration Page
 The registration page shows a form that includes email address, password, first name, and last name.
 
