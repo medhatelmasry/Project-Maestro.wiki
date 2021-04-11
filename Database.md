@@ -3,7 +3,7 @@ This page will house information about the database of Project Maestro.
 # Database Design
 This section outlines the database design of Project Maestro.
 
-![image](https://media.discordapp.net/attachments/818635272559919144/830636021414625301/wPXvszCvVBY2AAAAABJRU5ErkJggg.png?width=401&height=670)
+![Schema](https://i.imgur.com/AlW4U2d.png)
 > _Figure 1. Current database schema_
 
 ## Tables & Schemas
@@ -12,38 +12,56 @@ This section outlines each table in the database of Project Maestro and its sche
 ### User
 This section outlines the _Users_ table.
 
+![User](https://i.imgur.com/IQm2vo3.png)
+> _Figure 2. User table_
 
 ### Instructor
 This section outlines the _Instructor_ table.
 
+![Instructor](https://i.imgur.com/sLXyylg.png)
+> _Figure 3. Instructor table_
 
 ### Student
 This section outlines the _Student_ table.
 
+![Student](https://i.imgur.com/Ng1xgiP.png)
+> _Figure 4. Student table_
 
 ### Project Member
 This section outlines the _Project Member_ table.
 
+![Project Member](https://i.imgur.com/p7S7qai.png)
+> _Figure 5. Project Member table_
 
 ### Course List
 This section outlines the _Course List_ table.
 
+![Course List](https://i.imgur.com/369PAYn.png)
+> _Figure 6. Course List table_
 
 ### Course
 This section outlines the _Course_ table.
 
+![Course](https://i.imgur.com/FcH2iaq.png)
+> _Figure 7. Course table_
 
 ### Project Outline
 This section outlines the _Project Outline_ table.
 
+![Project Outline](https://i.imgur.com/FIl4QL2.png)
+> _Figure 8. Project Outline table_
 
 ### Project
 This section outlines the _Project_ table.
 
+![Project](https://i.imgur.com/BXN44pR.png)
+> _Figure 9. Project table_
 
 ### Goal
 This section outlines the _Goal_ table.
 
+![Goal](https://i.imgur.com/5TGD7mr.png)
+> _Figure 10. Goal table_
 
 ## Sample Data
 This section includes sample data for each table in the database for Project Maestro.
