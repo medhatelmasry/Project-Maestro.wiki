@@ -122,6 +122,7 @@ This section outlines the _Project Outline Details_ page.
 ## View Project Page
 This section outlines the _View Project_ page.
 
+![](https://media.discordapp.net/attachments/809560642959704125/830924004582752286/Screenshot_57.png)
 
 ### Functionality
 
