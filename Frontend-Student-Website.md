@@ -103,6 +103,7 @@ This section outlines the _Join Team_ page.
 ### Functionality
 
 #### Join Team Button
+When users click on the "Join Team" button, the user will join the selected team.
 
 
 ## Project Goals Page
