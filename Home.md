@@ -4,7 +4,7 @@ Welcome to the Project-Maestro wiki!
 Project Maestro is a platform that instructors and students to track assignments and projects for various courses. The student website has been developed using React and communicates with the SQLite database through the use of REST APIs. The instructor website has been developed using PHP and uses a SQLite database.
 
 # Pages
-In the following sections, you find quick overviews about some of the these you can expect to find in the sub-pages of this wiki.
+In the following sections, you find quick overviews about some of the things you can expect to find in the sub-pages of this wiki.
 
 ## Database
 The _Database_ page contains descriptions about the database design and database schema for Project Maestro.
