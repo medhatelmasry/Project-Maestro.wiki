@@ -88,7 +88,7 @@ This section outlines the _Add Students_ page.
 ### Functionality
 
 #### Add Button
-* adds students to a course
+* adds students to the corresponding course.
 
 ## View Project Outlines Page
 This section outlines the _View Projects_ page.
@@ -97,10 +97,10 @@ This section outlines the _View Projects_ page.
 ### Functionality
 
 #### View Details Button
-* redirects to project outline details
+* redirects to project outline details page.
 
 #### Create Project Outline Button
-* redirects to create project outline
+* redirects to create project outline page.
 
 ## Create Project Outline Page
 This section outlines the _Create Project Outline_ page.
@@ -108,7 +108,7 @@ This section outlines the _Create Project Outline_ page.
 ### Functionality
 
 #### Create Button
-
+* creates a new project outline using the form data, new outline gets added to view project outlines page.
 
 ## Project Outline Details Page
 This section outlines the _Project Outline Details_ page.
@@ -118,7 +118,7 @@ This section outlines the _Project Outline Details_ page.
 ### Functionality
 
 #### View Project Button
-
+* redirects to View Project Page.
 
 ## View Project Page
 This section outlines the _View Project_ page.
@@ -128,11 +128,11 @@ This section outlines the _View Project_ page.
 ### Functionality
 
 #### Add Members Button
-
+* redirects to Add Students to Project Page.
 #### View Goals Button
+* redirects to Project Goals.
 
-
-## Add Students Page
+## Add Students to Project Page
 This section outlines the _Add Students_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924395370381322/Screenshot_58.png)
@@ -140,10 +140,11 @@ This section outlines the _Add Students_ page.
 ### Functionality
 
 #### Add Button
-
+* adds students to corresponding project 
 
 ## Project Goals Page
 This section outlines the _Project Goals_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924789165195294/Screenshot_59.png)
 ### Functionality
+* displays the project goals
