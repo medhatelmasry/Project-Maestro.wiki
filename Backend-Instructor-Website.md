@@ -117,7 +117,7 @@ This section outlines the _Create Project Outline_ page.
 ## Project Outline Details Page
 This section outlines the _Project Outline Details_ page.
 ![](https://media.discordapp.net/attachments/809560642959704125/830922985854205962/Screenshot_55.png)
-> _Figure 10. Project Outline Details Page _
+> _Figure 10. Project Outline Details Page_
 
 ### Functionality
 
@@ -128,7 +128,7 @@ This section outlines the _Project Outline Details_ page.
 This section outlines the _View Project_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924004582752286/Screenshot_57.png)
-> _Figure 11.  View Project Page _
+> _Figure 11.  View Project Page_
 ### Functionality
 
 #### Add Members Button
@@ -140,7 +140,7 @@ This section outlines the _View Project_ page.
 This section outlines the _Add Students_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924395370381322/Screenshot_58.png)
-> _Figure 12.  Add Students to Project Page _
+> _Figure 12.  Add Students to Project Page_
 ### Functionality
 
 #### Add Button
@@ -150,6 +150,6 @@ This section outlines the _Add Students_ page.
 This section outlines the _Project Goals_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924789165195294/Screenshot_59.png)
-> _Figure 13.   Project Goals Page _
+> _Figure 13. Project Goals Page_
 ### Functionality
 * displays the project goals
