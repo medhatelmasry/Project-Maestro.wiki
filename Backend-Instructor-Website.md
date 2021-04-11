@@ -12,7 +12,7 @@ The landing page contains two buttons i.e. login and sign up that redirect to th
 ### Functionality
 
 #### Login Button
-The user can click on the Login button to go to the login page.
+The user can fill out the login form to go to instructor assignment page.
 
 #### Sign Up Button
 The user can click on the Register button to go to the register page.
