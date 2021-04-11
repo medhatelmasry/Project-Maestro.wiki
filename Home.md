@@ -21,7 +21,7 @@ The [_Database_](https://github.com/medhatelmasry/Project-Maestro/wiki/Database)
         * [Project Outline](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#project-outline)
         * [Project](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#project)
         * [Goal](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#goal)
-    *[Sample Data](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#sample-data)
+    * [Sample Data](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#sample-data)
 
 ### Frontend Student Website
 The _Frontend Student Website_ page contains descriptions about every page a student user can see. This includes details about the design and functionality of every page.
