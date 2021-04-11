@@ -7,7 +7,7 @@ The student website is a platform for students to track goals for projects in va
 ## Landing Page
 This section outlines the _Landing_ page.
 
-!(Landing Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830911811490021436/unknown.png)
 
 ### Functionality
 
@@ -19,7 +19,7 @@ This section outlines the _Landing_ page.
 ## Login Page
 This section outlines the _Login_ page.
 
-!(Login Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830911991890706442/unknown.png)
 
 ### Functionality
 
@@ -29,7 +29,7 @@ This section outlines the _Login_ page.
 ## Sign Up Page
 This section outlines the _Sign Up_ page.
 
-!(Sign Up Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830912122883145768/unknown.png)
 
 ### Functionality
 
@@ -39,7 +39,7 @@ This section outlines the _Sign Up_ page.
 ## Dashboard/Courses page
 This section outlines the _Dashboard/Courses_ page.
 
-!(Dashboard/Courses Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830912237849149470/unknown.png)
 
 ### Functionality
 
@@ -49,7 +49,7 @@ This section outlines the _Dashboard/Courses_ page.
 ## Project Outlines page
 This section outlines the _Project Outlines_ page.
 
-!(Project Outlines Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830912334695497759/unknown.png)
 
 ### Functionality
 
@@ -59,7 +59,7 @@ This section outlines the _Project Outlines_ page.
 ## View Project Outline Page
 This section outlines the _View Project Outlines_ page.
 
-!(View Project Outlines Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830912588593365002/unknown.png)
 
 ### Functionality
 
@@ -69,7 +69,7 @@ This section outlines the _View Project Outlines_ page.
 ## Your Project Page
 This section outlines the _Your Project_ page.
 
-!(Your Project Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830912701332062258/unknown.png)
 
 ### Functionality
 
@@ -83,7 +83,7 @@ This section outlines the _Your Project_ page.
 ## Join Team Page
 This section outlines the _Join Team_ page.
 
-!(Join Team Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830912818030706688/unknown.png)
 
 ### Functionality
 
@@ -93,7 +93,7 @@ This section outlines the _Join Team_ page.
 ## Project Goals Page
 This section outlines the _Project Goals_ page.
 
-!(Project Goals Page)[]
+![](https://cdn.discordapp.com/attachments/818608826252132352/830913090789834852/unknown.png)
 
 ### Functionality
 
