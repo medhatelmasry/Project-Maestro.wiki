@@ -21,7 +21,7 @@ The user can click on the Register button to go to the register page.
 ## Login Page
 The login page also shows a form that includes the email address and password, required to access the app.
 
-!(Login Page)[]
+![](https://media.discordapp.net/attachments/818608826252132352/830913063040974929/Screenshot_46.png)
 
 ### Functionality
 
