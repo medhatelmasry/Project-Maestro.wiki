@@ -68,7 +68,7 @@ The create course page includes a form that further includes course details that
 ## View Courses Page
 The view courses page shows a list of all the courses added by the instructors. This also includes add students, view projects and delete course button that will redirect to add students page, view projects page and delete course page respectively.
 
-![](blob:https://web.whatsapp.com/d23c7eaa-e609-4894-a0cb-472b4735dc71)
+![](https://media.discordapp.net/attachments/809560642959704125/830916928351764500/Screenshot_50.png)
 
 ### Functionality
 
