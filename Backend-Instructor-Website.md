@@ -73,6 +73,7 @@ The view courses page shows a list of all the courses added by the instructors. 
 ### Functionality
 
 #### Add Students Button
+* adds students to courses
 
 #### View Projects Button
 
