@@ -3,6 +3,8 @@ This section outlines details about the design and functionality of the frontend
 # Student Website
 The student website is a platform for students to track goals for projects in various courses.
 
+Here's the link to the website: [**Project Maestro Student Portal**](https://maestroproject.z5.web.core.windows.net/)
+
 
 ## Landing Page
 When student users visit the site, they will see the _Landing_ page. On this page, users will see two buttons allowing them to either sign up for a new account or login to their account.
@@ -76,7 +78,7 @@ On the _View Project Outlines_ page, users will see the due date for the project
 ### Functionality
 
 #### View Your Project Button
-When a user clicks on the _View Your Project_ button, they will be redirected to one of two pages. If the user either already created a project or joined a team, they will be redirected to the [_Project Goals_](#Project-Goals-Page) page. If they have not created a project or joined a team, they will be redirected to the [_Your Project](#Your-Project-Page) page.
+When a user clicks on the _View Your Project_ button, they will be redirected to one of two pages. If the user either already created a project or joined a team, they will be redirected to the [_Project Goals_](#Project-Goals-Page) page. If they have not created a project or joined a team, they will be redirected to the [_Your Project_](#Your-Project-Page) page.
 
 
 ## Your Project Page
@@ -103,7 +105,7 @@ This section outlines the _Join Team_ page.
 ### Functionality
 
 #### Join Team Button
-When users click on the "Join Team" button, the user will join the selected team.
+When users click on the _Join Team_ button, the user will join the selected team.
 
 
 ## Project Goals Page
