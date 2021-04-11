@@ -7,7 +7,7 @@ The following sections outline all the pages for the backend instructor website.
 ## Landing Page
 The landing page contains two buttons i.e. login and sign up that redirect to the login and register page respectively.
 
-!(Landing Page)[]
+![](https://media.discordapp.net/attachments/818608826252132352/830912643572826112/Screenshot_45.png)
 
 ### Functionality
 
