@@ -76,9 +76,10 @@ The view courses page shows a list of all the courses added by the instructors. 
 * redirects to add students page
 
 #### View Projects Button
+* redirects to view project outlines.
 
 #### Delete Button
-
+* deletes the corresponding entry
 
 ## Add Students Page
 This section outlines the _Add Students_ page.
