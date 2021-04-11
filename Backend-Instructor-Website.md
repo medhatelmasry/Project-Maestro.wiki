@@ -3,25 +3,52 @@ This page will outline the details about the backend instructor pages.
 # Backend Instructor Website
 The following sections outline all the pages for the backend instructor website.
 
+
 ## Landing Page
 The landing page contains two buttons i.e. login and sign up that redirect to the login and register page respectively.
+
+!(Landing Page)[]
 
 ### Functionality
 
 #### Login Button
 The user can click on the Login button to go to the login page.
 
-#### Register Button
+#### Sign Up Button
 The user can click on the Register button to go to the register page.
 
-## Registration Page
-The registration page shows a form that includes email address, password, first name, and last name.
 
 ## Login Page
 The login page also shows a form that includes the email address and password, required to access the app.
 
+!(Login Page)[]
+
+### Functionality
+
+#### Login Button
+
+
+## Sign Up Page
+This section outlines the _Sign Up_ page.
+
+!(Sign Up Page)[]
+
+### Functionality
+
+#### Sign Up Button
+
+
 ## Home Page
 The home page includes two buttons i.e. create course and view course.
+
+!(Home Page)[]
+
+### Functionality
+
+#### Create Course Button
+
+#### View Courses Button
+
 
 ## Create Course Page
 The create course page includes a form that further includes course details that should be filled by the instructor to create a course. Course details include:
@@ -30,12 +57,92 @@ The create course page includes a form that further includes course details that
 * Course Term
 * Instructor Id
 
+!(Create Course Page)[]
+
+### Functionality
+
+#### Create Button
+
+
 ## View Courses Page
 The view courses page shows a list of all the courses added by the instructors. This also includes add students, view projects and delete course button that will redirect to add students page, view projects page and delete course page respectively.
 
+!(View Courses Page)[]
+
+### Functionality
+
+#### Add Students Button
+
+#### View Projects Button
+
+#### Delete Button
+
+
 ## Add Students Page
+This section outlines the _Add Students_ page.
 
-## View Projects Page
+!(Add Students Page)[]
 
-## Delete Course Page
-This includes the detail of the course that is requested by the instructor to delete. This will ask for confirmation from the instructor before deleting any course.
+### Functionality
+
+#### Add Button
+
+
+## View Project Outlines Page
+This section outlines the _View Projects_ page.
+
+!(View Project Outlines Page)[]
+
+### Functionality
+
+#### View Details Button
+
+#### Create Project Outline Button
+
+
+## Create Project Outline Page
+This section outlines the _Create Project Outline_ page.
+
+### Functionality
+
+#### Create Button
+
+
+## Project Outline Details Page
+This section outlines the _Project Outline Details_ page.
+
+!(Project Outline Details Page)[]
+
+### Functionality
+
+#### View Project Button
+
+
+## View Project Page
+This section outlines the _View Project_ page.
+
+!(View Project Page)[]
+
+### Functionality
+
+#### Add Members Button
+
+#### View Goals Button
+
+
+## Add Students Page
+This section outlines the _Add Students_ page.
+
+!(Add Students Page)[]
+
+### Functionality
+
+#### Add Button
+
+
+## Project Goals Page
+This section outlines the _Project Goals_ page.
+
+!(Project Goals Page)[]
+
+### Functionality
