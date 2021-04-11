@@ -15,7 +15,7 @@ The landing page contains two buttons i.e. login and sign up that redirect to th
 The user can fill out the login form to go to instructor assignment page.
 
 #### Sign Up Button
-The register button allows the user to sign up for the application.
+The sign up button allows the user to register for the application.
 
 
 ## Login Page
