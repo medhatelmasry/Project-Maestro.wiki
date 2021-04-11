@@ -101,7 +101,7 @@ This section outlines the _View Projects_ page.
 
 ## Create Project Outline Page
 This section outlines the _Create Project Outline_ page.
-
+![](https://media.discordapp.net/attachments/809560642959704125/830920496634658876/Screenshot_54.png)
 ### Functionality
 
 #### Create Button
