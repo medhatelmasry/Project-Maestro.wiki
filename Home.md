@@ -7,7 +7,7 @@ Project Maestro is a platform that instructors and students to track assignments
 In the following sections, you find quick overviews about some of the things you can expect to find in the sub-pages of this wiki.
 
 ## Database
-The _Database_ page contains descriptions about the database design and database schema for Project Maestro.
+The [_Database_](https://github.com/medhatelmasry/Project-Maestro/wiki/Database) page contains descriptions about the database design and database schema for Project Maestro.
 
 ### Sections:
 * 
