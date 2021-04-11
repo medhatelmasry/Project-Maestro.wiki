@@ -110,7 +110,7 @@ This section outlines the _Create Project Outline_ page.
 ## Project Outline Details Page
 This section outlines the _Project Outline Details_ page.
 
-!(Project Outline Details Page)[]
+
 
 ### Functionality
 
