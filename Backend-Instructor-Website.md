@@ -56,7 +56,7 @@ The create course page includes a form that further includes course details that
 * Course Term
 * Instructor Id
 
-!(Create Course Page)[]
+![](https://media.discordapp.net/attachments/818608826252132352/830914890591633458/Screenshot_49.png)
 
 ### Functionality
 
