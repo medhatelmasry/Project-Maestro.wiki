@@ -63,7 +63,7 @@ The create course page includes a form that further includes course details that
 ### Functionality
 
 #### Create Button
-*creates an entry using form data
+* creates an entry using form data
 
 ## View Courses Page
 The view courses page shows a list of all the courses added by the instructors. This also includes add students, view projects and delete course button that will redirect to add students page, view projects page and delete course page respectively.
