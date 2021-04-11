@@ -135,7 +135,7 @@ This section outlines the _View Project_ page.
 ## Add Students Page
 This section outlines the _Add Students_ page.
 
-!(Add Students Page)[]
+![](https://media.discordapp.net/attachments/809560642959704125/830924395370381322/Screenshot_58.png)
 
 ### Functionality
 
