@@ -97,9 +97,10 @@ This section outlines the _View Projects_ page.
 ### Functionality
 
 #### View Details Button
+* redirects to project outline details
 
 #### Create Project Outline Button
-
+* redirects to create project outline
 
 ## Create Project Outline Page
 This section outlines the _Create Project Outline_ page.
