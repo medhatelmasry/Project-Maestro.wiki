@@ -45,9 +45,11 @@ The home page includes two buttons i.e. create course and view course.
 ### Functionality
 
 #### Create Course Button
+* redirects to create course page
 
 #### View Courses Button
 
+* redirects to view courses page
 
 ## Create Course Page
 The create course page includes a form that further includes course details that should be filled by the instructor to create a course. Course details include:
