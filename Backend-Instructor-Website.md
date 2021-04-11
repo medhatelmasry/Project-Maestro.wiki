@@ -145,6 +145,5 @@ This section outlines the _Add Students_ page.
 ## Project Goals Page
 This section outlines the _Project Goals_ page.
 
-!(Project Goals Page)[]
-
+![](https://media.discordapp.net/attachments/809560642959704125/830924789165195294/Screenshot_59.png)
 ### Functionality
