@@ -30,8 +30,7 @@ The login page also shows a form that includes the email address and password, r
 
 ## Sign Up Page
 This section outlines the _Sign Up_ page.
-
-https://media.discordapp.net/attachments/818608826252132352/830914396162097172/Screenshot_48.png
+![](https://media.discordapp.net/attachments/818608826252132352/830914396162097172/Screenshot_48.png)
 
 ### Functionality
 
