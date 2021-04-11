@@ -8,7 +8,7 @@ The following sections outline all the pages for the backend instructor website.
 The landing page contains two buttons i.e. login and sign up that redirect to the login and register page respectively.
 
 ![](https://media.discordapp.net/attachments/818608826252132352/830912643572826112/Screenshot_45.png)
-
+> _Figure 1. Landing Page_
 ### Functionality
 
 #### Login Button
@@ -23,6 +23,7 @@ The login page also shows a form that includes the email address and password, r
 
 ![](https://media.discordapp.net/attachments/818608826252132352/830913063040974929/Screenshot_46.png)
 
+> _Figure 2. Login Page_
 ### Functionality
 
 #### Login Button
@@ -32,6 +33,7 @@ The login page also shows a form that includes the email address and password, r
 This section outlines the _Sign Up_ page.
 ![](https://media.discordapp.net/attachments/818608826252132352/830914396162097172/Screenshot_48.png)
 
+> _Figure 3. Sign Up Page_
 ### Functionality
 
 #### Sign Up Button
@@ -42,6 +44,7 @@ The home page includes two buttons i.e. create course and view course.
 
 ![](https://media.discordapp.net/attachments/818608826252132352/830913497122340884/Screenshot_47.png)
 
+> _Figure 4. Home Page_
 ### Functionality
 
 #### Create Course Button
@@ -59,7 +62,7 @@ The create course page includes a form that further includes course details that
 * Instructor Id
 
 ![](https://media.discordapp.net/attachments/818608826252132352/830914890591633458/Screenshot_49.png)
-
+> _Figure 5. Create Course page_
 ### Functionality
 
 #### Create Button
@@ -69,7 +72,7 @@ The create course page includes a form that further includes course details that
 The view courses page shows a list of all the courses added by the instructors. This also includes add students, view projects and delete course button that will redirect to add students page, view projects page and delete course page respectively.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830916928351764500/Screenshot_50.png)
-
+> _Figure 6. View Courses page_
 ### Functionality
 
 #### Add Students Button
@@ -84,7 +87,7 @@ The view courses page shows a list of all the courses added by the instructors. 
 ## Add Students Page
 This section outlines the _Add Students_ page.
 ![](https://media.discordapp.net/attachments/809560642959704125/830919070324359258/Screenshot_52.png)
-
+> _Figure 7. Add Students Page_
 ### Functionality
 
 #### Add Button
@@ -93,7 +96,7 @@ This section outlines the _Add Students_ page.
 ## View Project Outlines Page
 This section outlines the _View Projects_ page.
 ![](https://media.discordapp.net/attachments/809560642959704125/830919906622963753/Screenshot_53.png)
-
+> _Figure 8. View Project Outlines Page_
 ### Functionality
 
 #### View Details Button
@@ -105,6 +108,7 @@ This section outlines the _View Projects_ page.
 ## Create Project Outline Page
 This section outlines the _Create Project Outline_ page.
 ![](https://media.discordapp.net/attachments/809560642959704125/830920496634658876/Screenshot_54.png)
+> _Figure 9. Create Project Outline Page_
 ### Functionality
 
 #### Create Button
@@ -113,7 +117,7 @@ This section outlines the _Create Project Outline_ page.
 ## Project Outline Details Page
 This section outlines the _Project Outline Details_ page.
 ![](https://media.discordapp.net/attachments/809560642959704125/830922985854205962/Screenshot_55.png)
-
+> _Figure 10. Project Outline Details Page _
 
 ### Functionality
 
@@ -124,7 +128,7 @@ This section outlines the _Project Outline Details_ page.
 This section outlines the _View Project_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924004582752286/Screenshot_57.png)
-
+> _Figure 11.  View Project Page _
 ### Functionality
 
 #### Add Members Button
@@ -136,7 +140,7 @@ This section outlines the _View Project_ page.
 This section outlines the _Add Students_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924395370381322/Screenshot_58.png)
-
+> _Figure 12.  Add Students to Project Page _
 ### Functionality
 
 #### Add Button
@@ -146,5 +150,6 @@ This section outlines the _Add Students_ page.
 This section outlines the _Project Goals_ page.
 
 ![](https://media.discordapp.net/attachments/809560642959704125/830924789165195294/Screenshot_59.png)
+> _Figure 13.   Project Goals Page _
 ### Functionality
 * displays the project goals
