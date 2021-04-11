@@ -110,7 +110,7 @@ This section outlines the _Create Project Outline_ page.
 
 ## Project Outline Details Page
 This section outlines the _Project Outline Details_ page.
-![](https://media.discordapp.net/attachments/809560642959704125/830919906622963753/Screenshot_53.png)
+![](https://media.discordapp.net/attachments/809560642959704125/830922985854205962/Screenshot_55.png)
 
 
 ### Functionality
