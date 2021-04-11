@@ -41,7 +41,7 @@ This section outlines the _Sign Up_ page.
 ## Home Page
 The home page includes two buttons i.e. create course and view course.
 
-!(Home Page)[]
+![](https://media.discordapp.net/attachments/818608826252132352/830913497122340884/Screenshot_47.png)
 
 ### Functionality
 
