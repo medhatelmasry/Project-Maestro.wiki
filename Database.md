@@ -123,3 +123,10 @@ CourseList Table
 |1               |C16536    |1       |
 |2               |A23734    |2       |
 |3               |M24834    |3       |
+
+Course Table 
+|CourseId    |CourseName          |CourseTerm |InstructorId|
+|------------|:------------------:|----------:|-----------:|
+|C16536      |Comp Architecture   |2          |A123949349  |
+|C23734      |Comp Laws           |4          |A238984893  |
+|M24834      |Discrete Math       |3          |A293230939  |
