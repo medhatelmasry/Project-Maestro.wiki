@@ -89,8 +89,8 @@ This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDe
 This section includes sample data for each table in the database for Project Maestro.
 
 ###User
-| UserId        | UserEmail       | UserPassword  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| UserId    | UserEmail               | UserPassword| UserFName | UserLName |
+| --------- |:-----------------------:|:-----------:|:---------:|----------:|
+|A011234567 | BobBuilder@gmail.com    |*******      |Bob        |Builder    |
+|A032377653 | GalvinKlein@hotmail.com |********     |Galvin     |Klein      |
+|A273876883 | jeff@my.bcit.ca         |************ |Jeff       |Harrison   |
