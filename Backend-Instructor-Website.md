@@ -16,10 +16,10 @@ The landing page contains two buttons i.e. login and sign up that redirect to th
 ### Functionality
 
 #### Login Button
-The user can fill out the login form to go to instructor assignment page.
+* redirects to login page
 
 #### Sign Up Button
-The sign up button allows the user to register for the application.
+* redirects to Sign Up Page
 
 ---
 
@@ -32,6 +32,8 @@ The login page also shows a form that includes the email address and password, r
 ### Functionality
 
 #### Login Button
+* When users click on the Login button, it will first validate their email and password input. 
+If the email and password are correct, the users will be redirected to the Home page.
 
 ---
 
@@ -44,7 +46,7 @@ This section outlines the _Sign Up_ page.
 ### Functionality
 
 #### Sign Up Button
-
+* When users click on the Sign Up button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the Login page.
 ---
 
 ## Home Page
