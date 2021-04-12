@@ -5,6 +5,7 @@ The student website is a platform for students to track goals for projects in va
 
 Here's the link to the website: [**Project Maestro Student Portal**](https://maestroproject.z5.web.core.windows.net/)
 
+---
 
 ## Landing Page
 When student users visit the site, they will see the _Landing_ page. On this page, users will see two buttons allowing them to either sign up for a new account or login to their account.
@@ -20,6 +21,7 @@ When users click on the _Login_ button, it will redirect them to the [_Login_](#
 #### Sign Up Button
 When users click on the _Sign Up_ button, it will redirect them to the [_Sign Up_](#Sign-Up-Page) page.
 
+---
 
 ## Login Page
 On the _Login_ page, users will be asked to enter in their email and password for their account. Currently, if any incorrect credentials are entered, the user will get a warning message.
@@ -32,6 +34,7 @@ On the _Login_ page, users will be asked to enter in their email and password fo
 #### Login Button
 When users click on the _Login_ button, it will first validate their email and password input. If the email and password are correct, the users will be redirected to the [_Dashboard/Courses_](#Dashboard/Courses-Page) page.
 
+---
 
 ## Sign Up Page
 On the _Sign Up_ page, users will be asked to enter in an email, password, first name, and last name. All input fields must be filled out before the form can be submitted.
@@ -44,6 +47,7 @@ On the _Sign Up_ page, users will be asked to enter in an email, password, first
 #### Sign Up Button
 When users click on the _Sign Up_ button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the [_Login_](#Login-Page) page.
 
+---
 
 ## Dashboard/Courses Page
 On the _Dashboard/Courses_ page, users will a list of courses with buttons to view each individual course. Each user will only be able to see courses that they have been added to by instructors.
@@ -56,6 +60,7 @@ On the _Dashboard/Courses_ page, users will a list of courses with buttons to vi
 #### View Course Button
 When users click the _View Course_ button, it will redirect them to the [_Project Outlines_](#Project-Outlines-Page) page for the selected course.
 
+---
 
 ## Project Outlines Page
 On the _Project Outlines_ page, users will see a list of project outlines for the selected course. Each project outline will have a _View Project Outline_ button to allow them to see more details about it.
@@ -68,6 +73,7 @@ On the _Project Outlines_ page, users will see a list of project outlines for th
 #### View Project Outline Button
 When users click on the _View Project Outline_ button, they will be redirected to the [_View Project Outline_](#View-Project-Outline-Page) page.
 
+---
 
 ## View Project Outline Page
 On the _View Project Outlines_ page, users will see the due date for the project as well as a project description. From there, they will be able to click on the _View Your Project_ button to view their own project for this project outline.
@@ -80,6 +86,7 @@ On the _View Project Outlines_ page, users will see the due date for the project
 #### View Your Project Button
 When a user clicks on the _View Your Project_ button, they will be redirected to one of two pages. If the user either already created a project or joined a team, they will be redirected to the [_Project Goals_](#Project-Goals-Page) page. If they have not created a project or joined a team, they will be redirected to the [_Your Project_](#Your-Project-Page) page.
 
+---
 
 ## Your Project Page
 On the _Your Project_ page, a user will be given two options. They can either create a new project or join an existing team with a project.
@@ -95,6 +102,7 @@ When users click on the _Create A Project_ button, they will be redirected to th
 #### Join A Team Button
 When users click on the _Join A Team_ button, they will be redirected to the [_Join Team_](#Join-Team-Page) page.
 
+---
 
 ## Join Team Page
 This section outlines the _Join Team_ page.
@@ -107,6 +115,7 @@ This section outlines the _Join Team_ page.
 #### Join Team Button
 When users click on the _Join Team_ button, the user will join the selected team.
 
+---
 
 ## Project Goals Page
 On the _Project Goals_ page, users will be able to see a list of goals for their project. For each goal, users will be able to mark the goal as complete, edit the goal, or delete the goal. At the bottom of the list, users can also add new goals by clicking the _Add Goal_ button.
