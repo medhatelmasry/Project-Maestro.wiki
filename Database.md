@@ -102,3 +102,11 @@ Instructor Table
 |A233648764   |1       |
 |A083746746   |2       |
 |A236254643   |3       |
+
+Student Table 
+|StudentId  |UserId|StudentSet|
+|-----------|:----:|---------:|
+|A08738727  |1     |D         |
+|A23425634  |2     |S         |
+|A2126367   |3     |M         |
+
