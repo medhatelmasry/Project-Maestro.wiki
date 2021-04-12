@@ -88,7 +88,7 @@ This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDe
 ## Sample Data
 This section includes sample data for each table in the database for Project Maestro.
 
-###User
+##User
 | UserId    | UserEmail               | UserPassword| UserFName | UserLName |
 | --------- |:-----------------------:|:-----------:|:---------:|----------:|
 |A011234567 | BobBuilder@gmail.com    |*******      |Bob        |Builder    |
