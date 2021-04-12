@@ -87,3 +87,10 @@ This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDe
 
 ## Sample Data
 This section includes sample data for each table in the database for Project Maestro.
+
+###User
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
