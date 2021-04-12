@@ -1,7 +1,9 @@
-This page will outline the details about the backend instructor pages.
+This section outlines details about the design and functionality of the backend instructor website.
 
 # Backend Instructor Website
-The following sections outline all the pages for the backend instructor website.
+The instructor website is a platform for instructors to track student projects and create project outlines for various courses.
+
+Here's a link to the website: [**Project Maestro Instructor Portal**](https://maestroapp.azurewebsites.net/index.php)
 
 
 ## Landing Page
