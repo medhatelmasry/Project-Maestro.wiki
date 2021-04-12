@@ -87,10 +87,18 @@ This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDe
 
 ## Sample Data
 This section includes sample data for each table in the database for Project Maestro.
-
-##User
+ 
+User Table
 | UserId    | UserEmail               | UserPassword| UserFName | UserLName |
 | --------- |:-----------------------:|:-----------:|:---------:|----------:|
-|A011234567 | BobBuilder@gmail.com    |*******      |Bob        |Builder    |
-|A032377653 | GalvinKlein@hotmail.com |********     |Galvin     |Klein      |
-|A273876883 | jeff@my.bcit.ca         |************ |Jeff       |Harrison   |
+|1          | BobBuilder@gmail.com    |*******      |Bob        |Builder    |
+|2          | GalvinKlein@hotmail.com |********     |Galvin     |Klein      |
+|3          | jeff@my.bcit.ca         |************ |Jeff       |Harrison   |
+
+Instructor Table
+
+|InstructorId | UserId |
+|------------ |-------:|
+|A233648764   |1       |
+|A083746746   |2       |
+|A236254643   |3       |
