@@ -1,4 +1,4 @@
-This page will house information about the database of Project Maestro.
+This page will house information about the database design and schema of Project Maestro.
 
 # Database Design
 This section outlines the database design of Project Maestro.
