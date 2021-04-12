@@ -110,3 +110,9 @@ Student Table
 |A23425634  |2     |S         |
 |A2126367   |3     |M         |
 
+ProjectMember Table 
+|ProjectMemberID |ProjectId | UserId |
+|----------------|:--------:|-------:|
+|A123949349      |1         |1       |
+|A238984893      |2         |2       |
+|A293230939      |3         |3       |
