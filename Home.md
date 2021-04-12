@@ -6,6 +6,8 @@ Project Maestro is a platform for instructors and students to track assignments 
 ## Pages
 In the following sections, you find quick overviews about some of the things you can expect to find in the sub-pages of this wiki. You will also find quick links to all the sections within the sub-pages.
 
+---
+
 ### Database
 The [_Database_](https://github.com/medhatelmasry/Project-Maestro/wiki/Database) page contains descriptions about the database design and database schema for Project Maestro.
 
@@ -22,6 +24,8 @@ The [_Database_](https://github.com/medhatelmasry/Project-Maestro/wiki/Database)
         * [Project](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#project)
         * [Goal](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#goal)
     * [Sample Data](https://github.com/medhatelmasry/Project-Maestro/wiki/Database#sample-data)
+
+---
 
 ### Frontend Student Website
 The [_Frontend Student Website_](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website) page contains descriptions about every page a student user can see. This includes details about the design and functionality of every page.
@@ -60,6 +64,8 @@ The [_Frontend Student Website_](https://github.com/medhatelmasry/Project-Maestr
             * [Edit Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#edit-button)
             * [Delete Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#delete-button)
             * [Goal Button](https://github.com/medhatelmasry/Project-Maestro/wiki/Frontend-Student-Website#add-goal-button)
+
+---
 
 ### Backend Instructor Website
 The [_Backend Instructor Website_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website) page contains descriptions about every page an instructor user can see. This includes details about the design and functionality of every page.
