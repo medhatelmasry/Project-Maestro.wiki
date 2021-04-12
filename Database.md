@@ -137,3 +137,10 @@ ProjectOutline Table
 |1                |Comp3975     |Assignment 1        |Create a PHP-React app displaying list of students|2021-03-28          |2021-04-04        |
 |2                |Comp 3717    |Assignment 1        |Create a nav drawer showing all the continents    |2021-04-05          |2021-04-09        |
 |3                |Comp 3522    |Assignment 1        |Create FAM using OOP principles                   |2021-02-21          |2021-03-12        |
+
+Project Table 
+|ProjectId    |ProjectName      |ProjectDesc                        |ProjectOutlineId|
+|-------------|:---------------:|:---------------------------------:|---------------:|
+|P1           |Project Maestro  |Students and Instructors App       |1               |
+|P2           |Get Out Explorer |Travel app                         |2               |
+|P3           |FAM              |Create FAM using OOP principles    |3               |
