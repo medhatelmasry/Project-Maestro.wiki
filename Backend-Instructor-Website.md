@@ -16,10 +16,10 @@ The landing page contains two buttons i.e. login and sign up that redirect to th
 ### Functionality
 
 #### Login Button
-* redirects to login page
+When users click on the Login button, it will redirect them to the Login page.
 
 #### Sign Up Button
-* redirects to Sign Up Page
+When users click on the Sign Up button, it will redirect them to the Sign Up page.
 
 ---
 
@@ -32,7 +32,7 @@ The login page also shows a form that includes the email address and password, r
 ### Functionality
 
 #### Login Button
-* When users click on the Login button, it will first validate their email and password input. 
+When users click on the Login button, it will first validate their email and password input. 
 If the email and password are correct, the users will be redirected to the Home page.
 
 ---
@@ -46,7 +46,7 @@ This section outlines the _Sign Up_ page.
 ### Functionality
 
 #### Sign Up Button
-* When users click on the Sign Up button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the Login page.
+When users click on the Sign Up button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the Login page.
 ---
 
 ## Home Page
@@ -58,10 +58,10 @@ The home page includes two buttons i.e. create course and view course.
 ### Functionality
 
 #### Create Course Button
-* redirects to create course page
+When users click on the Create button, it will redirect them to the create course page.
 
 #### View Courses Button
-* redirects to view courses page
+When users click on the View button, it will redirect them to the view courses page.
 
 ---
 
