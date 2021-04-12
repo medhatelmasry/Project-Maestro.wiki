@@ -144,3 +144,10 @@ Project Table
 |P1           |Project Maestro  |Students and Instructors App       |1               |
 |P2           |Get Out Explorer |Travel app                         |2               |
 |P3           |FAM              |Create FAM using OOP principles    |3               |
+
+Goal Table
+|GoalId       |ProjectId    |GoalDesc                                |GoalStart     |GoalEnd     |
+|-------------|:-----------:|:--------------------------------------:|:------------:|-----------:|
+|G1           |P1           |Code Rest API backend for front end team|2021-03-21    |2021-03-22  | 
+|G2           |P2           |Code UI for Hello Fresh                 |2021-04-01    |2021-04-02  |
+|G3           |P3           |Code UI for FAM                         |2021-04-09    |2021-04-10  |
