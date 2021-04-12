@@ -89,7 +89,7 @@ This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDe
 This section includes sample data for each table in the database for Project Maestro.
 
 ###User
-| Tables        | Are           | Cool  |
+| UserId        | UserEmail       | UserPassword  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
