@@ -120,13 +120,20 @@ ProjectMember Table
 CourseList Table 
 |CourseListId    |CourseId  |UserId  |
 |----------------|:--------:|-------:|
-|1               |C16536    |1       |
+|1               |Comp 3795 |1       |
 |2               |A23734    |2       |
 |3               |M24834    |3       |
 
 Course Table 
-|CourseId    |CourseName          |CourseTerm |InstructorId|
-|------------|:------------------:|----------:|-----------:|
-|C16536      |Comp Architecture   |2          |A123949349  |
-|C23734      |Comp Laws           |4          |A238984893  |
-|M24834      |Discrete Math       |3          |A293230939  |
+|CourseId    |CourseName                       |CourseTerm |InstructorId|
+|------------|:-------------------------------:|----------:|-----------:|
+|Comp 3975   |Server Side Scripting            |2          |A123949349  |
+|Comp 3717   |Android                          |4          |A238984893  |
+|Comp 3522   |Object Oriented Programming      |3          |A293230939  |
+
+ProjectOutline Table 
+|ProjectOutlineId |CourseId     |ProjectOutlineName  |ProjectOutlineReq                                 |ProjectOutlineStart |ProjectOutlineEnd |
+|-----------------|:-----------:|:------------------:|:------------------------------------------------:|:------------------:|-----------------:|
+|1                |Comp3975     |Assignment 1        |Create a PHP-React app displaying list of students|2021-03-28          |2021-04-04        |
+|2                |Comp 3717    |Assignment 1        |Create a nav drawer showing all the continents    |2021-04-05          |2021-04-09        |
+|3                |Comp 3522    |Assignment 1        |Create FAM using OOP principles                   |2021-02-21          |2021-03-12        |
