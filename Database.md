@@ -116,3 +116,10 @@ ProjectMember Table
 |A123949349      |1         |1       |
 |A238984893      |2         |2       |
 |A293230939      |3         |3       |
+
+CourseList Table 
+|CourseListId    |CourseId  |UserId  |
+|----------------|:--------:|-------:|
+|1               |C16536    |1       |
+|2               |A23734    |2       |
+|3               |M24834    |3       |
