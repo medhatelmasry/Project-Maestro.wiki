@@ -128,6 +128,7 @@ When users click the View Details button, they will be redirected to Project Out
 
 #### Create Project Outline Button
 When users click the Create Project Outline button, they will be redirected to the Create Project Outline page.
+
 ---
 
 ## Create Project Outline Page
