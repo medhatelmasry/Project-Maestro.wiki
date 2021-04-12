@@ -47,6 +47,7 @@ This section outlines the _Sign Up_ page.
 
 #### Sign Up Button
 When users click on the Sign Up button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the Login page.
+
 ---
 
 ## Home Page
@@ -58,10 +59,10 @@ The home page includes two buttons i.e. create course and view course.
 ### Functionality
 
 #### Create Course Button
-When users click on the Create button, it will redirect them to the create course page.
+When users click on the Create Course button, it will redirect them to the create course page.
 
 #### View Courses Button
-When users click on the View button, it will redirect them to the view courses page.
+When users click on the View Courses button, it will redirect them to the view courses page.
 
 ---
 
@@ -78,7 +79,7 @@ The create course page includes a form that further includes course details that
 ### Functionality
 
 #### Create Button
-* creates an entry using form data
+This button will create an entry using the data from the form.
 
 ---
 
@@ -91,13 +92,13 @@ The view courses page shows a list of all the courses added by the instructors. 
 ### Functionality
 
 #### Add Students Button
-* redirects to add students page
+When users click on Add Students button, it will redirect them to the Add Students page.
 
 #### View Projects Button
-* redirects to view project outlines.
+When users click on the View Projects button, it will redirect them to the view project outlines.
 
 #### Delete Button
-* deletes the corresponding entry
+The delete button deletes the corresponding entry.
 
 ---
 
@@ -110,7 +111,7 @@ This section outlines the _Add Students_ page.
 ### Functionality
 
 #### Add Button
-* adds students to the corresponding course.
+This button adds students to the corresponding course.
 
 ---
 
@@ -123,11 +124,10 @@ This section outlines the _View Projects_ page.
 ### Functionality
 
 #### View Details Button
-* redirects to project outline details page.
+When users click the View Details button, they will be redirected to Project Outline Details page.
 
 #### Create Project Outline Button
-* redirects to create project outline page.
-
+When users click the Create Project Outline button, they will be redirected to the Create Project Outline page.
 ---
 
 ## Create Project Outline Page
@@ -139,7 +139,7 @@ This section outlines the _Create Project Outline_ page.
 ### Functionality
 
 #### Create Button
-* creates a new project outline using the form data, new outline gets added to view project outlines page.
+Creates a new project outline using the form data, the new outline gets added to view project outlines page.
 
 ---
 
@@ -152,7 +152,7 @@ This section outlines the _Project Outline Details_ page.
 ### Functionality
 
 #### View Project Button
-* redirects to View Project Page.
+When users click View Project button, they will be redirect to the View Project Page.
 
 ---
 
@@ -165,10 +165,10 @@ This section outlines the _View Project_ page.
 ### Functionality
 
 #### Add Members Button
-* redirects to Add Students to Project Page.
+When users click the Add Members button, they will be redirected to Add Students to Project page.
 
 #### View Goals Button
-* redirects to Project Goals.
+When users click the View Goals button, they will be redirected to Project Goals page.
 
 ---
 
@@ -181,7 +181,7 @@ This section outlines the _Add Students_ page.
 ### Functionality
 
 #### Add Button
-* adds students to corresponding project 
+This button adds students to corresponding project.
 
 ---
 
@@ -192,4 +192,4 @@ This section outlines the _Project Goals_ page.
 > _Figure 13. Project Goals Page_
 
 ### Functionality
-* displays the project goals
+This page displays the project goals.
