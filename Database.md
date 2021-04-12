@@ -14,7 +14,7 @@ This section outlines each table in the database of Project Maestro and its sche
 ---
 
 ### User
-This section outlines the _Users_ table.
+This section outlines the _Users_ table. It has UserId(Unique), UserEmail, UserPassword, UserFName, UserLName.
 
 ![User](https://i.imgur.com/IQm2vo3.png)
 > _Figure 2. User table_
@@ -22,7 +22,7 @@ This section outlines the _Users_ table.
 ---
 
 ### Instructor
-This section outlines the _Instructor_ table.
+This section outlines the _Instructor_ table. It has InstructorId(Unique), UserId.
 
 ![Instructor](https://i.imgur.com/sLXyylg.png)
 > _Figure 3. Instructor table_
@@ -30,7 +30,7 @@ This section outlines the _Instructor_ table.
 ---
 
 ### Student
-This section outlines the _Student_ table.
+This section outlines the _Student_ table.It has StudentId(Unique),UserId,StudentSet 
 
 ![Student](https://i.imgur.com/Ng1xgiP.png)
 > _Figure 4. Student table_
@@ -38,7 +38,7 @@ This section outlines the _Student_ table.
 ---
 
 ### Project Member
-This section outlines the _Project Member_ table.
+This section outlines the _Project Member_ table. It has ProjectMemberId(Unique), ProjectId, UserId.
 
 ![Project Member](https://i.imgur.com/p7S7qai.png)
 > _Figure 5. Project Member table_
@@ -46,7 +46,7 @@ This section outlines the _Project Member_ table.
 ---
 
 ### Course List
-This section outlines the _Course List_ table.
+This section outlines the _Course List_ table. It has CourseListId(Unique), CourseId,UserID.
 
 ![Course List](https://i.imgur.com/369PAYn.png)
 > _Figure 6. Course List table_
@@ -54,7 +54,7 @@ This section outlines the _Course List_ table.
 ---
 
 ### Course
-This section outlines the _Course_ table.
+This section outlines the _Course_ table. It has CourseID(Unique),CourseName,CourseTerm,InstructorId.
 
 ![Course](https://i.imgur.com/FcH2iaq.png)
 > _Figure 7. Course table_
@@ -62,7 +62,7 @@ This section outlines the _Course_ table.
 ---
 
 ### Project Outline
-This section outlines the _Project Outline_ table.
+This section outlines the _Project Outline_ table. It has ProjectOutlineId(Unique),CourseId,ProjectOutlineName, ProjectOutlineReq, ProjectOutlineStart, ProjectOutlineEnd.
 
 ![Project Outline](https://i.imgur.com/FIl4QL2.png)
 > _Figure 8. Project Outline table_
@@ -70,7 +70,7 @@ This section outlines the _Project Outline_ table.
 ---
 
 ### Project
-This section outlines the _Project_ table.
+This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName,ProjectDesc,ProjectOutlineId.
 
 ![Project](https://i.imgur.com/BXN44pR.png)
 > _Figure 9. Project table_
@@ -78,7 +78,7 @@ This section outlines the _Project_ table.
 ---
 
 ### Goal
-This section outlines the _Goal_ table.
+This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDesc, GoalStart, GoalEnd.
 
 ![Goal](https://i.imgur.com/5TGD7mr.png)
 > _Figure 10. Goal table_
