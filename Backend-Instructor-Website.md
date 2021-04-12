@@ -95,7 +95,7 @@ The view courses page shows a list of all the courses added by the instructors. 
 When users click on Add Students button, it will redirect them to the Add Students page.
 
 #### View Projects Button
-When users click on the View Projects button, it will redirect them to the view project outlines.
+When users click on the View Projects button, it will redirect them to the View Project Outlines.
 
 #### Delete Button
 The delete button deletes the corresponding entry.
