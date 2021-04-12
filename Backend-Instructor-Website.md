@@ -16,10 +16,10 @@ The landing page contains two buttons i.e. login and sign up that redirect to th
 ### Functionality
 
 #### Login Button
-When users click on the Login button, it will redirect them to the Login page.
+When users click on the _Login_ button, it will redirect them to the [_Login_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#login-page) page.
 
 #### Sign Up Button
-When users click on the Sign Up button, it will redirect them to the Sign Up page.
+When users click on the _Sign Up_ button, it will redirect them to the [_Sign Up_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#sign-up-page) page.
 
 ---
 
@@ -32,8 +32,8 @@ The login page also shows a form that includes the email address and password, r
 ### Functionality
 
 #### Login Button
-When users click on the Login button, it will first validate their email and password input. 
-If the email and password are correct, the users will be redirected to the Home page.
+When users click on the _Login_ button, it will first validate their email and password input. 
+If the email and password are correct, the users will be redirected to the [_Home_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#home-page) page.
 
 ---
 
@@ -46,7 +46,7 @@ This section outlines the _Sign Up_ page.
 ### Functionality
 
 #### Sign Up Button
-When users click on the Sign Up button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the Login page.
+When users click on the _Sign Up_ button, it will first validate their email, password, first name, and last name. The password must be at least six characters, contain at least one uppercase letter, contain at least one number, and contain at least one special character/symbol. If all input fields are valid, a new account is created and the user is redirected to the [_Login_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#login-page) page.
 
 ---
 
@@ -59,10 +59,10 @@ The home page includes two buttons i.e. create course and view course.
 ### Functionality
 
 #### Create Course Button
-When users click on the Create Course button, it will redirect them to the create course page.
+When users click on the _Create Course_ button, it will redirect them to the [_Create Course_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#add-students-to-project-page) page.
 
 #### View Courses Button
-When users click on the View Courses button, it will redirect them to the view courses page.
+When users click on the _View Courses_ button, it will redirect them to the [_View Courses_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#add-students-to-project-page) page.
 
 ---
 
@@ -92,10 +92,10 @@ The view courses page shows a list of all the courses added by the instructors. 
 ### Functionality
 
 #### Add Students Button
-When users click on Add Students button, it will redirect them to the Add Students page.
+When users click on _Add Students_ button, it will redirect them to the [_Add Students_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#add-students-to-project-page) page.
 
 #### View Projects Button
-When users click on the View Projects button, it will redirect them to the View Project Outlines.
+When users click on the _View Projects_ button, it will redirect them to the [_View Project_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#view-project-page) Outlines.
 
 #### Delete Button
 The delete button deletes the corresponding entry.
@@ -124,10 +124,10 @@ This section outlines the _View Projects_ page.
 ### Functionality
 
 #### View Details Button
-When users click the View Details button, they will be redirected to Project Outline Details page.
+When users click the _View Details_ button, they will be redirected to [_Project Outline Details_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#project-goals-page) page.
 
 #### Create Project Outline Button
-When users click the Create Project Outline button, they will be redirected to the Create Project Outline page.
+When users click the _Create Project Outline_ button, they will be redirected to the [_Create Project Outline_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#project-goals-page) page.
 
 ---
 
@@ -153,7 +153,7 @@ This section outlines the _Project Outline Details_ page.
 ### Functionality
 
 #### View Project Button
-When users click View Project button, they will be redirect to the View Project Page.
+When users click _View Project_ button, they will be redirect to the [_View Project_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#project-goals-page) Page.
 
 ---
 
@@ -166,10 +166,10 @@ This section outlines the _View Project_ page.
 ### Functionality
 
 #### Add Members Button
-When users click the Add Members button, they will be redirected to Add Students to Project page.
+When users click the _Add Members_ button, they will be redirected to [_Add Students to Project_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#add-students-to-project-page) page.
 
 #### View Goals Button
-When users click the View Goals button, they will be redirected to Project Goals page.
+When users click the _View Goals_ button, they will be redirected to [_Project Goals_](https://github.com/medhatelmasry/Project-Maestro/wiki/Backend-Instructor-Website#project-goals-page) page.
 
 ---
 
