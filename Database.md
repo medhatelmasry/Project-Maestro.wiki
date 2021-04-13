@@ -70,7 +70,7 @@ This section outlines the _Project Outline_ table. It has ProjectOutlineId(Uniqu
 ---
 
 ### Project
-This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName, ProjectDesc, ProjectOutlineId.The primary key for this table is ProjectId and foreign key is CourseId which is coming from Course table.
+This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName, ProjectDesc, ProjectOutlineId.The primary key for this table is ProjectId and foreign key is ProjectOutlineID which is coming from ProjectOutline table.
 
 ![Project](https://i.imgur.com/BXN44pR.png)
 > _Figure 9. Project table_
