@@ -88,64 +88,63 @@ This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDe
 ## Sample Data
 This section includes sample data for each table in the database for Project Maestro.
  
-User Table
+**User Table**
 | UserId    | UserEmail               | UserPassword| UserFName | UserLName |
 | --------- |:-----------------------:|:-----------:|:---------:|----------:|
 |1          | BobBuilder@gmail.com    |*******      |Bob        |Builder    |
 |2          | GalvinKlein@hotmail.com |********     |Galvin     |Klein      |
 |3          | jeff@my.bcit.ca         |************ |Jeff       |Harrison   |
 
-Instructor Table
-
+**Instructor Table**
 |InstructorId | UserId |
 |------------ |-------:|
 |A233648764   |1       |
 |A083746746   |2       |
 |A236254643   |3       |
 
-Student Table 
+**Student Table**
 |StudentId  |UserId|StudentSet|
 |-----------|:----:|---------:|
 |A08738727  |1     |D         |
 |A23425634  |2     |S         |
 |A2126367   |3     |M         |
 
-ProjectMember Table 
+**ProjectMember Table**
 |ProjectMemberID |ProjectId | UserId |
 |----------------|:--------:|-------:|
 |A123949349      |1         |1       |
 |A238984893      |2         |2       |
 |A293230939      |3         |3       |
 
-CourseList Table 
+**CourseList Table**
 |CourseListId    |CourseId  |UserId  |
 |----------------|:--------:|-------:|
 |1               |Comp 3795 |1       |
 |2               |A23734    |2       |
 |3               |M24834    |3       |
 
-Course Table 
+**Course Table**
 |CourseId    |CourseName                       |CourseTerm |InstructorId|
 |------------|:-------------------------------:|----------:|-----------:|
 |Comp 3975   |Server Side Scripting            |2          |A123949349  |
 |Comp 3717   |Android                          |4          |A238984893  |
 |Comp 3522   |Object Oriented Programming      |3          |A293230939  |
 
-ProjectOutline Table 
+**ProjectOutline Table**
 |ProjectOutlineId |CourseId     |ProjectOutlineName  |ProjectOutlineReq                                 |ProjectOutlineStart |ProjectOutlineEnd |
 |-----------------|:-----------:|:------------------:|:------------------------------------------------:|:------------------:|-----------------:|
 |1                |Comp3975     |Assignment 1        |Create a PHP-React app displaying list of students|2021-03-28          |2021-04-04        |
 |2                |Comp 3717    |Assignment 1        |Create a nav drawer showing all the continents    |2021-04-05          |2021-04-09        |
 |3                |Comp 3522    |Assignment 1        |Create FAM using OOP principles                   |2021-02-21          |2021-03-12        |
 
-Project Table 
+**Project Table**
 |ProjectId    |ProjectName      |ProjectDesc                        |ProjectOutlineId|
 |-------------|:---------------:|:---------------------------------:|---------------:|
 |P1           |Project Maestro  |Students and Instructors App       |1               |
 |P2           |Get Out Explorer |Travel app                         |2               |
 |P3           |FAM              |Create FAM using OOP principles    |3               |
 
-Goal Table
+**Goal Table**
 |GoalId       |ProjectId    |GoalDesc                                |GoalStart     |GoalEnd     |
 |-------------|:-----------:|:--------------------------------------:|:------------:|-----------:|
 |G1           |P1           |Code Rest API backend for front end team|2021-03-21    |2021-03-22  | 
