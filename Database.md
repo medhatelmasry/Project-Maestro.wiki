@@ -38,7 +38,7 @@ This section outlines the _Student_ table. It has StudentId(Unique), UserId, Stu
 ---
 
 ### Project Member
-This section outlines the _Project Member_ table. It has ProjectMemberId(Unique), ProjectId, UserId.The primary key for this table is ProjectMemberId and foreign keya are UserId and ProjectId which are coming from User table and Project Table respectively.
+This section outlines the _Project Member_ table. It has ProjectMemberId(Unique), ProjectId, UserId.The primary key for this table is ProjectMemberId and foreign keys are UserId and ProjectId which are coming from User table and Project Table respectively.
 
 ![Project Member](https://i.imgur.com/p7S7qai.png)
 > _Figure 5. Project Member table_
@@ -62,7 +62,7 @@ This section outlines the _Course_ table. It has CourseID(Unique), CourseName, C
 ---
 
 ### Project Outline
-This section outlines the _Project Outline_ table. It has ProjectOutlineId(Unique), CourseId, ProjectOutlineName, ProjectOutlineReq, ProjectOutlineStart, ProjectOutlineEnd.
+This section outlines the _Project Outline_ table. It has ProjectOutlineId(Unique), CourseId, ProjectOutlineName, ProjectOutlineReq, ProjectOutlineStart, ProjectOutlineEnd.The primary key for this table is ProjectOutlineId and foreign key is CourseId which is coming from Course table.
 
 ![Project Outline](https://i.imgur.com/FIl4QL2.png)
 > _Figure 8. Project Outline table_
@@ -78,7 +78,7 @@ This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName
 ---
 
 ### Goal
-This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDesc, GoalStart, GoalEnd.The primary key for this table is GoalId and foreign key is ProjectId which is coming from User table.
+This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDesc, GoalStart, GoalEnd.The primary key for this table is GoalId and foreign key is ProjectId which is coming from Project table.
 
 ![Goal](https://i.imgur.com/5TGD7mr.png)
 > _Figure 10. Goal table_
