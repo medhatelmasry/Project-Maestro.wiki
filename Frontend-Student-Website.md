@@ -3,8 +3,6 @@ This section outlines details about the design and functionality of the frontend
 # Student Website
 The student website is a platform for students to track goals for projects in various courses.
 
-Here's the link to the website: [**Project Maestro Student Portal**](https://maestroproject.z5.web.core.windows.net/)
-
 ---
 
 ## Landing Page
