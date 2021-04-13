@@ -14,7 +14,7 @@ This section outlines each table in the database of Project Maestro and its sche
 ---
 
 ### User
-This section outlines the _Users_ table. It has UserId(Unique), UserEmail, UserPassword, UserFName, UserLName.
+This section outlines the _Users_ table. It has UserId(Unique), UserEmail, UserPassword, UserFName, UserLName. The primary key for this table is UserID
 
 ![User](https://i.imgur.com/IQm2vo3.png)
 > _Figure 2. User table_
@@ -22,7 +22,7 @@ This section outlines the _Users_ table. It has UserId(Unique), UserEmail, UserP
 ---
 
 ### Instructor
-This section outlines the _Instructor_ table. It has InstructorId(Unique), UserId.
+This section outlines the _Instructor_ table. It has InstructorId(Unique), UserId. The primary key for this table is InstructorId and foreign key is UserId which is coming from User table.
 
 ![Instructor](https://i.imgur.com/sLXyylg.png)
 > _Figure 3. Instructor table_
@@ -30,7 +30,7 @@ This section outlines the _Instructor_ table. It has InstructorId(Unique), UserI
 ---
 
 ### Student
-This section outlines the _Student_ table. It has StudentId(Unique), UserId, StudentSet 
+This section outlines the _Student_ table. It has StudentId(Unique), UserId, StudentSet. The primary key for this table is StudentId and foreign key is UserId which is coming from User table.
 
 ![Student](https://i.imgur.com/Ng1xgiP.png)
 > _Figure 4. Student table_
@@ -38,7 +38,7 @@ This section outlines the _Student_ table. It has StudentId(Unique), UserId, Stu
 ---
 
 ### Project Member
-This section outlines the _Project Member_ table. It has ProjectMemberId(Unique), ProjectId, UserId.
+This section outlines the _Project Member_ table. It has ProjectMemberId(Unique), ProjectId, UserId.The primary key for this table is ProjectMemberId and foreign keya are UserId and ProjectId which are coming from User table and Project Table respectively.
 
 ![Project Member](https://i.imgur.com/p7S7qai.png)
 > _Figure 5. Project Member table_
@@ -46,7 +46,7 @@ This section outlines the _Project Member_ table. It has ProjectMemberId(Unique)
 ---
 
 ### Course List
-This section outlines the _Course List_ table. It has CourseListId(Unique), CourseId, UserID.
+This section outlines the _Course List_ table. It has CourseListId(Unique), CourseId, UserID. The primary key for this table is CourseListId and foreign keys are UserId and CourseId which are coming from User table and Course table respectively.
 
 ![Course List](https://i.imgur.com/369PAYn.png)
 > _Figure 6. Course List table_
@@ -54,7 +54,7 @@ This section outlines the _Course List_ table. It has CourseListId(Unique), Cour
 ---
 
 ### Course
-This section outlines the _Course_ table. It has CourseID(Unique), CourseName, CourseTerm, InstructorId.
+This section outlines the _Course_ table. It has CourseID(Unique), CourseName, CourseTerm, InstructorId.The primary key for this table is CourseId and foreign key is InstructorId which is coming from Instructor table.
 
 ![Course](https://i.imgur.com/FcH2iaq.png)
 > _Figure 7. Course table_
@@ -70,7 +70,7 @@ This section outlines the _Project Outline_ table. It has ProjectOutlineId(Uniqu
 ---
 
 ### Project
-This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName, ProjectDesc, ProjectOutlineId.
+This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName, ProjectDesc, ProjectOutlineId.The primary key for this table is ProjectId and foreign key is CourseId which is coming from Course table.
 
 ![Project](https://i.imgur.com/BXN44pR.png)
 > _Figure 9. Project table_
@@ -78,7 +78,7 @@ This section outlines the _Project_ table. It has ProjectId(Unique), ProjectName
 ---
 
 ### Goal
-This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDesc, GoalStart, GoalEnd.
+This section outlines the _Goal_ table. It has GoalId(Unique), ProjectId, GoalDesc, GoalStart, GoalEnd.The primary key for this table is GoalId and foreign key is ProjectId which is coming from User table.
 
 ![Goal](https://i.imgur.com/5TGD7mr.png)
 > _Figure 10. Goal table_
